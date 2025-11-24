@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nafeesathul Misriya - Women's Virtual Islamic Academy</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <!-- Replace 'assets/logo.jpeg' with your actual logo path -->
+                <img src="logo.jpeg" alt="Nafeesathul Misriya Logo" class="logo-image">
+                <span>Nafeesathul Misriya</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="http://localhost:5171/login" class="btn btn-primary">Login</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <svg class="hero-pattern" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path fill="currentColor" d="M45.5,-77.1C58.9,-69.3,69.7,-56.9,77.8,-42.8C85.9,-28.7,91.3,-12.9,91.5,3.1C91.7,19.1,86.7,35.3,77.8,48.7C68.9,62.1,56.1,72.7,41.8,79.8C27.5,86.9,11.7,90.5,-3.9,96.4C-19.5,102.3,-35,110.5,-48.7,103.5C-62.4,96.5,-74.3,74.3,-81.7,51.1C-89.1,27.9,-92,3.7,-88.5,-18.7C-85,-41.1,-75.1,-61.7,-60.7,-69.3C-46.3,-76.9,-27.4,-71.5,-9.9,-57.6C7.6,-43.7,32.1,-84.9,45.5,-77.1Z" transform="translate(100 100)" />
+        </svg>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">
+                    <i data-lucide="moon" class="badge-icon"></i>
+                    Women's Virtual Islamic Academy
+                </span>
+                <h1>Empowering Muslim Women Through Knowledge</h1>
+                <p>Join our virtual academy and embark on a transformative journey of Islamic education. Learn Quran, Arabic, and Islamic studies from the comfort of your home with expert female instructors.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="openRegistrationModal()">
+                        <i data-lucide="sparkles"></i>
+                        Start Your Journey
+                    </button>
+                    <a href="#courses" class="btn btn-outline">
+                        <i data-lucide="book-open"></i>
+                        Explore Courses
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <h3 style="text-align: center; margin-bottom: 1.5rem; color: var(--charcoal);">Why Choose Us?</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">1,200+</div>
+                            <div class="stat-label">Active Students</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Expert Teachers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">85+</div>
+                            <div class="stat-label">Courses</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i data-lucide="sparkles"></i>
+                    Our Features
+                </span>
+                <h2 class="section-title">Excellence in Islamic Education</h2>
+                <p class="section-description">Discover a comprehensive learning experience designed specifically for Muslim women seeking authentic Islamic knowledge</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3 class="feature-title">Quran & Tajweed</h3>
+                    <p class="feature-description">Master the art of Quranic recitation with proper tajweed under the guidance of certified female instructors. Learn at your own pace with recorded and live sessions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="languages"></i>
+                    </div>
+                    <h3 class="feature-title">Arabic Language</h3>
+                    <p class="feature-description">Comprehensive Arabic courses from beginner to advanced levels. Understand the Quran and Islamic texts in their original language.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="library"></i>
+                    </div>
+                    <h3 class="feature-title">Islamic Studies</h3>
+                    <p class="feature-description">Deep dive into Islamic history, fiqh, hadith, and contemporary issues. Build a strong foundation in your faith.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="video"></i>
+                    </div>
+                    <h3 class="feature-title">Live Classes</h3>
+                    <p class="feature-description">Interactive virtual classrooms with real-time video sessions. Engage with teachers and fellow students in a supportive environment.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <h3 class="feature-title">Flexible Schedule</h3>
+                    <p class="feature-description">Study at times that suit your lifestyle. Access recorded lessons anytime and join live sessions that fit your schedule.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <h3 class="feature-title">Certification</h3>
+                    <p class="feature-description">Earn recognized certificates upon course completion. Showcase your achievement and commitment to Islamic education.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i data-lucide="graduation-cap"></i>
+                    Our Courses
+                </span>
+                <h2 class="section-title">Explore Our Programs</h2>
+                <p class="section-description">Choose from our wide range of courses designed to meet your learning goals</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Quran Recitation & Tajweed</h3>
+                        <p class="course-description">Learn proper Quranic pronunciation and tajweed rules with expert guidance. Perfect for beginners and those seeking improvement.</p>
+                        
+                        <button class="btn btn-primary" onclick="openRegistrationModal()">
+                            <i data-lucide="arrow-right"></i>
+                            Enroll Now
+                        </button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <i data-lucide="languages"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Arabic Language Bundle</h3>
+                        <p class="course-description">Comprehensive Arabic program covering grammar, vocabulary, and conversation skills for reading Islamic texts.</p>
+                        
+                        <button class="btn btn-primary" onclick="openRegistrationModal()">
+                            <i data-lucide="arrow-right"></i>
+                            Enroll Now
+                        </button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <i data-lucide="library"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Islamic History & Ethics</h3>
+                        <p class="course-description">Explore the rich history of Islam and learn practical Islamic ethics for daily life in the modern world.</p>
+                        \
+                        <button class="btn btn-primary" onclick="openRegistrationModal()">
+                            <i data-lucide="arrow-right"></i>
+                            Enroll Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i data-lucide="message-square"></i>
+                    Testimonials
+                </span>
+                <h2 class="section-title">What Our Students Say</h2>
+                <p class="section-description">Hear from sisters who have transformed their lives through learning</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i data-lucide="quote"></i>
+                    </div>
+                    <p class="testimonial-text">"Joining Nafeesathul Misriya has been life-changing. The quality of education and the supportive community of sisters made learning so enjoyable. I've improved my Quran recitation tremendously!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FA</div>
+                        <div class="author-info">
+                            <h4>Fatima Ahmed</h4>
+                            <p>Quran & Tajweed Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i data-lucide="quote"></i>
+                    </div>
+                    <p class="testimonial-text">"The flexible schedule is perfect for busy mothers like me. I can learn at my own pace while managing my family. The teachers are incredibly patient and knowledgeable."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SA</div>
+                        <div class="author-info">
+                            <h4>Sarah Ali</h4>
+                            <p>Arabic Language Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i data-lucide="quote"></i>
+                    </div>
+                    <p class="testimonial-text">"I never thought I could understand Arabic, but the teaching method here is exceptional. Now I can read and understand basic Islamic texts. Alhamdulillah!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MY</div>
+                        <div class="author-info">
+                            <h4>Maryam Yusuf</h4>
+                            <p>Islamic Studies Student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Begin Your Journey?</h2>
+                <p>Join thousands of sisters worldwide in pursuing authentic Islamic knowledge</p>
+                <button class="btn btn-white" onclick="openRegistrationModal()">
+                    <i data-lucide="user-plus"></i>
+                    Register Now - It's Free!
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p style="color: #666; line-height: 1.7;">Nafeesathul Misriya is a premier online Islamic academy dedicated to empowering Muslim women through authentic Islamic education.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="http://localhost:5171/login">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Courses</h3>
+                <ul>
+                    <li><a href="#courses">Quran & Tajweed</a></li>
+                    <li><a href="#courses">Arabic Language</a></li>
+                    <li><a href="#courses">Islamic Studies</a></li>
+                    <li><a href="#courses">Fiqh & Jurisprudence</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>
+                        <i data-lucide="mail"></i>
+                        info@nafeesathul.edu
+                    </li>
+                    <li>
+                        <i data-lucide="phone"></i>
+                        +91 XXXXX XXXXX
+                    </li>
+                    <li>
+                        <i data-lucide="globe"></i>
+                        www.nafeesathul.edu
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Nafeesathul Misriya. All rights reserved. | Empowering Muslim Women Through Knowledge</p>
+        </div>
+    </footer>
+
+    <!-- Registration Modal -->
+    <div class="modal" id="registrationModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeRegistrationModal()">
+                <i data-lucide="x"></i>
+            </button>
+            <h2>
+                <i data-lucide="moon" style="display: inline; width: 32px; height: 32px; vertical-align: middle;"></i>
+                Join Our Academy
+            </h2>
+            <p style="color: #666; margin-bottom: 2rem;">Fill in your details to start your Islamic learning journey</p>
+            <form id="registrationForm" onsubmit="handleRegistration(event)">
+                <div class="form-group">
+                    <label for="fullName">
+                        <i data-lucide="user"></i>
+                        Full Name *
+                    </label>
+                    <input type="text" id="fullName" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">
+                        <i data-lucide="mail"></i>
+                        Email Address *
+                    </label>
+                    <input type="email" id="email" required placeholder="your.email@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">
+                        <i data-lucide="phone"></i>
+                        Phone Number *
+                    </label>
+                    <input type="tel" id="phone" required placeholder="+91 XXXXX XXXXX">
+                </div>
+                <div class="form-group">
+                    <label for="country">
+                        <i data-lucide="map-pin"></i>
+                        Country *
+                    </label>
+                    <input type="text" id="country" required placeholder="Enter your country">
+                </div>
+                <div class="form-group">
+                    <label for="course">
+                        <i data-lucide="book-open"></i>
+                        Interested Course *
+                    </label>
+                    <select id="course" required>
+                        <option value="">Select a course</option>
+                        <option value="quran">Quran Recitation & Tajweed</option>
+                        <option value="arabic">Arabic Language Bundle</option>
+                        <option value="islamic">Islamic History & Ethics</option>
+                        <option value="fiqh">Fiqh & Jurisprudence</option>
+                        <option value="hifz">Hifz Program</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="level">
+                        <i data-lucide="bar-chart"></i>
+                        Experience Level *
+                    </label>
+                    <select id="level" required>
+                        <option value="">Select your level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">
+                        <i data-lucide="message-square"></i>
+                        How did you hear about us?
+                    </label>
+                    <textarea id="message" placeholder="Optional: Tell us about yourself and your learning goals..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                    <i data-lucide="send"></i>
+                    Submit Registration
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
